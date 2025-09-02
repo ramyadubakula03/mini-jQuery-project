@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery Mini Project</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+      margin: 20px auto;
+      text-align: center;
+      line-height: 200px;
+      font-size: 18px;
+      border-radius: 10px;
+    }
+    button {
+      margin: 5px;
+      padding: 8px 12px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="title">Welcome to jQuery Mini Project</h2>
+
+  <div id="box">I am a Box</div>
+
+  <button id="changeTextBtn">Change Text</button>
+  <button id="changeColorBtn">Change Color</button>
+  <button id="toggleBoxBtn">Hide/Show Box</button>
+
+  <script>
+    
+    $(document).ready(function(){
+
+      
+      $("#changeTextBtn").click(function(){
+        $("#title").text("Text Changed Successfully ✅");
+      });
+
+      
+      $("#changeColorBtn").click(function(){
+        $("#box").css("background-color", "yellow");
+      });
+
+      
+      $("#toggleBoxBtn").click(function(){
+        $("#box").toggle(); 
+      });
+
+    });
+  </script>
+
+</body>
+</html>
